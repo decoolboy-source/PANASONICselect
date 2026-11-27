@@ -17,6 +17,16 @@ Tra đúng các mức nhiệt độ có trong dữ liệu nguồn (không nội 
 Số liệu trích từ catalogue của hãng, chỉ để **tham khảo sơ bộ** — đối chiếu tài liệu gốc
 hoặc nhà cung cấp trước khi chọn thiết bị cho dự án thực tế.
 
+## Sổ tay
+
+Tab **Sổ tay** (nút trên thanh đầu / thanh dưới, link thẳng `index.html#so-tay`): 7 thẻ song ngữ, tìm không dấu, lọc Cụm máy OCU / Lắp đặt & bảo trì — đọc tên model, phạm vi
+vận hành, chạy tiết kiệm, đi ống và nạp dầu, mã lỗi bo mạch E00–E07 và điện trở cảm biến, checklist
+khi chạy (tick lưu trong máy), bảo trì và xử lý tiếng ồn.
+
+Nguồn: hướng dẫn lắp đặt & vận hành OCU (ocur200sf) và catalogue Outdoor Type Fully Enclosed
+Condensing Units. Bảng mã lỗi phụ lục "MT Scroll Unit" (có biến tần) không đưa vào để tránh nhầm.
+Khoá localStorage: `PANASONICselect:hbChecks` (checklist).
+
 ## Cấu trúc thư mục
 
 ```
@@ -27,6 +37,8 @@ data-io.js      Xuất/Nhập dữ liệu JSON (chuẩn chung các app)
 nasa-ui.css     Giao diện CHUNG các app chọn thiết bị (giống hệt nhau giữa các app)
 icons.js        Bộ icon CHUNG (trích từ Lucide, chạy offline)
 style.css       Phần riêng của app
+handbook.js     Engine tab Sổ tay (giống hệt bản ở MYCOMselect)
+handbook-data.js Nội dung Sổ tay Panasonic (song ngữ) — sửa/thêm thẻ ở đây
 manifest.json   Khai báo PWA
 sw.js           Service worker — cache offline
 icon-*.png      Icon app
@@ -56,6 +68,10 @@ Cập nhật: sửa code/dữ liệu, tăng `CACHE_NAME` trong `sw.js` và `BUIL
 `app.js`, push lên `main`. Dòng "build ..." cuối trang cho biết bản đang chạy.
 
 ## Lịch sử phiên bản
+
+### 2026-11-27.2 — `PANASONICselect-v3`
+
+Thêm tab **Sổ tay** (handbook.js + handbook-data.js), thanh dưới thành 3 mục.
 
 ### 2026-11-26.1 — bản đầu `PANASONICselect-v1`
 
