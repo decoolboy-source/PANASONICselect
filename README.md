@@ -1,6 +1,6 @@
 # PANASONICselect — Chọn máy nén Panasonic (PWA)
 
-Ứng dụng web (PWA) chọn máy nén lạnh Panasonic (OCU) theo nhiệt độ ngưng tụ / bay hơi, tra theo model hoặc theo công suất lạnh. Chạy **offline** sau lần mở đầu tiên, có giỏ chọn
+Ứng dụng web (PWA) chọn máy nén lạnh Panasonic (OCU) theo nhiệt độ ngưng tụ / bay hơi, tra theo model hoặc theo năng suất lạnh. Chạy **offline** sau lần mở đầu tiên, có giỏ chọn
 thiết bị và xuất phiếu yêu cầu báo giá (CSV / In-PDF / Word).
 
 - Địa chỉ: https://decoolboy-source.github.io/PANASONICselect/
@@ -25,7 +25,7 @@ khi chạy (tick lưu trong máy), bảo trì và xử lý tiếng ồn.
 
 Nguồn: hướng dẫn lắp đặt & vận hành OCU (ocur200sf) và catalogue Outdoor Type Fully Enclosed
 Condensing Units. Bảng mã lỗi phụ lục "MT Scroll Unit" (có biến tần) không đưa vào để tránh nhầm.
-Khoá localStorage: `PANASONICselect:hbChecks` (checklist).
+Khóa localStorage: `PANASONICselect:hbChecks` (checklist).
 
 ## Cấu trúc thư mục
 
@@ -62,8 +62,8 @@ Repo GitHub `decoolboy-source/PANASONICselect`, GitHub Pages từ nhánh `main`,
 App chạy tại `/PANASONICselect/` chung origin với site chính và các app khác, nên:
 
 - Service worker đăng ký tương đối `./sw.js`, scope `./`.
-- Cache tên `PANASONICselect-v<số>`; khi kích hoạt chỉ xoá cache có tiền tố này.
-- Khoá localStorage có tiền tố `PANASONICselect:`.
+- Cache tên `PANASONICselect-v<số>`; khi kích hoạt chỉ xóa cache có tiền tố này.
+- Khóa localStorage có tiền tố `PANASONICselect:`.
 - File xuất dữ liệu `PANASONICselect_YYYYMMDD.json` (`app: "PANASONICselect"`, `schemaVersion: 1`).
 
 Cập nhật: sửa code/dữ liệu, tăng `CACHE_NAME` trong `sw.js` và `BUILD_VERSION` trong
@@ -87,5 +87,5 @@ Thêm tab **Sổ tay** (handbook.js + handbook-data.js), thanh dưới thành 3 
 
 ### 2026-11-26.1 — bản đầu `PANASONICselect-v1`
 
-Tách từ MCselect: chỉ dữ liệu Panasonic (OCU), ẩn bước chọn hãng, đánh số lại các bước 1–5; khoá lưu trữ, cache,
+Tách từ MCselect: chỉ dữ liệu Panasonic (OCU), ẩn bước chọn hãng, đánh số lại các bước 1–5; khóa lưu trữ, cache,
 file xuất dữ liệu dùng tiền tố `PANASONICselect`.

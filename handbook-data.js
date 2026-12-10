@@ -34,7 +34,7 @@ const HB_CARDS = [
           [["Loại cụm", "Unit type"], "F", ["Cụm ngưng tụ giải nhiệt gió", "Air-cooled condensing unit"]],
           [["Nguồn điện", "Power supply"], "-D", ["Hậu tố -D = 1 pha", "Suffix -D = single phase"]],
         ],
-        note: ["Môi trường dưới −15 °C: cần gói tuỳ chọn khởi động nhiệt độ thấp.", "Ambient below −15 °C: low-temperature start-up option package required."] },
+        note: ["Môi trường dưới −15 °C: cần gói tùy chọn khởi động nhiệt độ thấp.", "Ambient below −15 °C: low-temperature start-up option package required."] },
     ],
   },
   {
@@ -78,7 +78,7 @@ const HB_CARDS = [
     src: SRC_MAN,
     blocks: [
       { type: "list", items: [
-        ["Nhiệt độ bay hơi giảm 1 °C → công suất lạnh giảm 3–6 %. Nhiệt độ ngưng tăng 5 °C → công suất giảm khoảng 9–18 % và điện năng tăng.", "Evap temp −1 °C → capacity −3–6 %. Condensing +5 °C → capacity about −9–18 % and more power."],
+        ["Nhiệt độ bay hơi giảm 1 °C → năng suất lạnh giảm 3–6 %. Nhiệt độ ngưng tăng 5 °C → công suất giảm khoảng 9–18 % và điện năng tăng.", "Evap temp −1 °C → capacity −3–6 %. Condensing +5 °C → capacity about −9–18 % and more power."],
         ["Chọn dàn lạnh đủ lớn để nâng nhiệt độ bay hơi; không để hàng chắn cửa gió dàn lạnh; đóng mở cửa kho nhanh; vệ sinh dàn ngưng định kỳ.", "Size the evaporator generously; keep air paths clear; open doors briefly; clean the condenser regularly."],
       ] },
       { type: "table",
@@ -161,7 +161,7 @@ const HB_CARDS = [
         note: ["Trích một số điểm từ bảng điện trở cảm biến 5–30 °C trong hướng dẫn.", "Selected points from the manual's 5–30 °C sensor resistance table."] },
       { type: "list", items: [
         ["Các bảo vệ: áp đẩy cao, quá dòng, nhiệt độ đẩy, đảo pha, đứt cảm biến nhiệt, bảo vệ motor máy nén.", "Protections: high discharge pressure, over-current, discharge temperature, anti-phase, sensor break, compressor motor."],
-        ["Áp thấp dưới mức OFF của rơ-le: máy nén dừng; lên trên mức ON: chạy lại sau thời gian trễ cài sẵn (1 phút hoặc 3 phút tuỳ model).", "Low pressure below the switch OFF value stops the compressor; above ON it restarts after the factory delay (1 or 3 min by model)."],
+        ["Áp thấp dưới mức OFF của rơ-le: máy nén dừng; lên trên mức ON: chạy lại sau thời gian trễ cài sẵn (1 phút hoặc 3 phút tùy model).", "Low pressure below the switch OFF value stops the compressor; above ON it restarts after the factory delay (1 or 3 min by model)."],
         ["Quạt dàn ngưng: nhiệt độ ngưng cao hơn giá trị cài thì chạy tốc độ cao, thấp hơn thì tốc độ trung bình.", "Condenser fan: high speed above the condensing set point, medium speed below it."],
       ] },
     ],
@@ -189,7 +189,7 @@ const HB_CARDS = [
           [["Siết chặt dây điện; chân đế máy nén; nối đất", "Wiring tightness; compressor mounting; earthing"], ["Mỗi mùa (3 tháng)", "Each season"]],
           [["Màu và lượng dầu máy nén", "Compressor oil colour and level"], ["Theo màu dầu", "By oil colour"]],
           [["Thiết bị bảo vệ (nút chảy)", "Protective parts (fusible plug)"], ["Hằng năm", "Yearly"]],
-          [["Vệ sinh dàn ngưng", "Condenser cleaning"], ["Ít nhất 3 tháng/lần, tuỳ môi trường", "At least every 3 months, by environment"]],
+          [["Vệ sinh dàn ngưng", "Condenser cleaning"], ["Ít nhất 3 tháng/lần, tùy môi trường", "At least every 3 months, by environment"]],
         ] },
       { type: "alert", tone: "info", text: ["Chạy/dừng liên tục làm dầu bị cuốn đi khi khởi động, thiếu bôi trơn. Nguyên nhân thường gặp: cài áp thấp sai, lọc hút tắc, công suất lệch tải, đặt cảm biến nhiệt sai chỗ (gió lạnh thổi thẳng vào).",
                                             "Short cycling carries oil out at start-up and starves lubrication. Usual causes: wrong LP setting, clogged suction filter, capacity/load mismatch, misplaced temperature sensor (in the cold air stream)."] },
@@ -200,7 +200,7 @@ const HB_CARDS = [
     title: ["Bảo trì & thay thế linh kiện", "Maintenance & part replacement"],
     src: SRC_MAN,
     blocks: [
-      { type: "p", text: ["Không có mốc thay thế cố định — tuỳ tần suất chạy, điều kiện và môi trường. Kiểm tra toàn diện khi chạy thử, khi bảo trì định kỳ và khi sửa hệ thống.",
+      { type: "p", text: ["Không có mốc thay thế cố định — tùy tần suất chạy, điều kiện và môi trường. Kiểm tra toàn diện khi chạy thử, khi bảo trì định kỳ và khi sửa hệ thống.",
                           "No fixed replacement times — depends on duty, conditions and environment. Inspect fully at commissioning, routine service and system repair."] },
       { type: "table",
         head: [["Bộ phận", "Part"], ["Kiểm tra / tiêu chí thay", "Check / replace when"]],
@@ -215,7 +215,7 @@ const HB_CARDS = [
           [["Khởi động từ (contactor)", "Magnet switch"], ["Tiếp điểm mòn, dính, rung lạch cạch → thay", "Worn, welded or chattering contacts → replace"]],
           [["Motor quạt", "Fan motor"], ["Tiếng lạ, bạc đạn nặng, chảy dầu → thay", "Abnormal sound, heavy bearing, oil leak → replace"]],
           [["Thiết bị bảo vệ / điều khiển", "Protective / control devices"], ["Tác động sai, điều khiển kém do rung tiếp điểm → thay", "Poor operation or control due to chattering → replace"]],
-          [["Đầu cos, dây điện", "Terminals, wiring"], ["Không đổi màu, không lão hoá cách điện", "No discolouration or insulation ageing"]],
+          [["Đầu cos, dây điện", "Terminals, wiring"], ["Không đổi màu, không lão hóa cách điện", "No discolouration or insulation ageing"]],
           [["Điện trở sưởi cacte", "Crankcase heater"], ["Ôm sát vào máy nén", "Fitted tightly to the compressor"]],
           [["Bo mạch (PCB)", "PCB"], ["Không khởi động, báo lỗi sai, logic điều khiển lỗi → thay", "Won't start, false alarms or logic errors → replace"]],
         ] },
